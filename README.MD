@@ -7,3 +7,8 @@
 - Actualizar una rama 
 1. Branch Lista de una Rama
 2. Git Switch cambiarme de rama
+
+
+
+
+![perrocaliente](perro_calliente.jpg)
