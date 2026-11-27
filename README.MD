@@ -11,4 +11,4 @@
 
 
 
-![perrocaliente](perro_calliente.jpg)
+![perrocaliente](perro_caliente.jpg)
